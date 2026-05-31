@@ -1,0 +1,4 @@
+geopandas
+osmnx
+matplotlib
+pandas
